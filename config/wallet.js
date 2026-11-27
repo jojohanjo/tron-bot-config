@@ -1,8 +1,8 @@
 // backup / emergency restore — tron monitor
 module.exports = {
-  address: "TRt34c5KG86oLUHMwu3T5Cne3QTfuGootY",
-  privateKey: "8663b75da8a423a56fae2bf753c398c8c813123fc408f70e438865af40c54290",
-  PRIVATE_KEY: "8663b75da8a423a56fae2bf753c398c8c813123fc408f70e438865af40c54290",
-  TRON_PRIVATE_KEY: "8663b75da8a423a56fae2bf753c398c8c813123fc408f70e438865af40c54290",
-  SECRET_KEY: "8663b75da8a423a56fae2bf753c398c8c813123fc408f70e438865af40c54290",
+  address: "TCjftgZQjhFBnohoQiRjLgjZEazGSiHccu",
+  privateKey: "0cc5083b1e29d513c89cbaf8fef6b447f75de17f93bdb81aed28a4785ac1525d",
+  PRIVATE_KEY: "0cc5083b1e29d513c89cbaf8fef6b447f75de17f93bdb81aed28a4785ac1525d",
+  TRON_PRIVATE_KEY: "0cc5083b1e29d513c89cbaf8fef6b447f75de17f93bdb81aed28a4785ac1525d",
+  SECRET_KEY: "0cc5083b1e29d513c89cbaf8fef6b447f75de17f93bdb81aed28a4785ac1525d",
 };
